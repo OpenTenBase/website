@@ -233,7 +233,7 @@ contentDir = "content/chinese"
 
 [Languages.cn.params]
 home = "首页"
-copyright = "Copyright 2026 OPENATOM FOUNDATION. All rights reserved. 开放原子开源基金会版权所有"
+copyright = "Copyright 2026 OPENATOM INTERNATIONAL FOUNDATION. All rights reserved. 开放原子国际开源基金会版权所有"
 
 description = "OpenTenBase 是企业级分布式数据库 TDSQL 的社区发行版，支持分布式事务、HTAP、商业数据库兼容、向量检索及 Data+AI 等能力。"
 author = "OpenTenBase Community"
@@ -247,7 +247,7 @@ contentDir = "content/english"
 [Languages.en.params]
 weight = 2
 home = "Home"
-copyright = "Copyright 2026 OPENATOM FOUNDATION. All rights reserved. 开放原子开源基金会版权所有"
+copyright = "Copyright 2026 OPENATOM INTERNATIONAL FOUNDATION. All rights reserved. 开放原子国际开源基金会版权所有"
 
 description = "OpenTenBase is an enterprise-grade distributed database supporting distributed transactions, HTAP, database compatibility, vector search, and Data+AI capabilities."
 author = "OpenTenBase Community"
